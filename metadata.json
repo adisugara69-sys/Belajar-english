@@ -1,0 +1,6 @@
+{
+  "name": "Belajar Inggris",
+  "description": "Aplikasi latihan percakapan bahasa Inggris profesional dengan susun kata, suara penutur asli, tutor diskusi interaktif, dan pengaturan koneksi model yang fleksibel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
